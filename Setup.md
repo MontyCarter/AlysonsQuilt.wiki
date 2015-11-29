@@ -10,3 +10,5 @@
 
         * `bundle exec cap production deploy` to deploy the master branch
         * `bundle exec cap development deploy` to deploy the development branch
+
+1. To run the server locally, do `bundle exec rails server`.
