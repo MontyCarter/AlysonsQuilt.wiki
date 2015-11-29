@@ -2,11 +2,11 @@
 
 1. Clone the repository onto your machine.
 
-1 Enter the repository and do:
+1. Enter the repository and do:
 
-11 `bundle` to install all of the gems
+    1. `bundle` to install all of the gems
 
-11 Try deploying:
+    1. Try deploying:
 
-*** `bundle exec cap production deploy` to deploy the master branch
-*** `bundle exec cap development deploy` to deploy the development branch
+        * `bundle exec cap production deploy` to deploy the master branch
+        * `bundle exec cap development deploy` to deploy the development branch
